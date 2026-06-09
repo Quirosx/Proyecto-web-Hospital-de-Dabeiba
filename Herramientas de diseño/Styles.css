@@ -1,0 +1,163 @@
+body {
+    padding: 25px 10px 0px 10px;
+}
+
+.titulo_principal {
+    text-align: center;    
+}
+
+.cl {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #f2f3f4;
+}
+
+.cl img {
+    width: 250px;
+    height: 325px;    
+}
+
+.menu{
+    margin-top: 30px
+}
+
+.navegacion{
+    display: flex;
+    justify-content: center;
+}
+
+.btn-light {
+    background-color: #BBD8FC !important;
+}
+
+.pall{
+    padding: 10px;
+}
+
+.content-mv {
+    justify-content: space-evenly;
+}
+
+footer {
+    background-color: rgb(217, 213, 213);
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* login **/
+
+.login-principal {
+    background-color: rgb(191, 191, 228);
+    width: 600px;
+    border-radius: 20px;
+    padding: 15px;
+    height: 400px;
+    box-shadow: 5px 5px 15px rgba(105, 37, 37, 0.4);
+    padding-top: 100px;
+    margin-top: 150px; 
+    margin-left: 100px;     
+}
+
+.principal {
+    background-image: url(imagenes/logo.jpeg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: right;
+    background-size: 800px;    
+}
+
+.atras {
+    background-color: rgb(209, 209, 234);
+    border-radius: 8px;
+    transition: 0,3s;
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .titulo_principal h1 {
+        font-size: 1.3rem;
+    }
+
+    /* Menú se acomoda en varias filas */
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    /* Imágenes se ajustan al ancho del celular */
+    .cl {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .cl img {
+        width: 90%;
+        max-width: 250px;
+        height: auto;
+    }
+
+    /* Tarjetas de Misión y Visión ocupan todo el ancho */
+    .content-mv {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pall {
+        width: 95% !important;
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* La fila principal se convierte en columna */
+    header .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* El logo se centra y se hace más pequeño */
+    header .col-2 img {
+        width: 120px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    /* La navegación se centra y los botones se ajustan */
+    .navegacion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu .btn {
+        width: 90%;
+        max-width: 200px;
+        margin: 5px 0;
+    }
+
+    /* Botones de registro e iniciar sesión */
+    header .col-2 .btn,
+    header .col-2 a.btn {
+        width: 90%;
+        max-width: 200px;
+        margin: 5px 0;
+    }
+
+    /* Reduce tamaño del título principal */
+    .titulo_principal h1 {
+        font-size: 1.2rem;
+        text-align: center;
+    }
+}
+
+header .btn {
+    white-space: nowrap;
+}
